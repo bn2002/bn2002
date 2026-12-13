@@ -11,7 +11,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,swift,kotlin,nodejs,java,docker,postgres,git,linux,latex,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Ctensorflow%2Csklearn%2Canaconda%2Cswift%2Ckotlin%2Cnodejs%2Cjava%2Cdocker%2Cpostgres%2Cgit%2Clinux%2Clatex%2Cvscode&theme=dark" />
     <img height="40" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,swift,kotlin,nodejs,java,docker,postgres,git,linux,latex,vscode&theme=light" />
   </picture>
 </p>
